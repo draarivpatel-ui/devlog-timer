@@ -1,0 +1,13 @@
+{
+  "name": "devlog-timer",
+  "private": true,
+  "type": "module",
+  "description": "Zero dependency Stardance devlog cap timer and Markdown workbench",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
