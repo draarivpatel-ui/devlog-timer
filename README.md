@@ -4,7 +4,7 @@ I built Devlog Timer after learning the hard way how the Hack Club Stardance dev
 
 ![Devlog Timer tracking a live coding session against the 10-hour cap](screenshot.png)
 
-* **Try it live:** [https://aariv.me/devlog-timer/](https://aariv.me/devlog-timer/)
+* **Try it live:** [https://aariv.xyz/devlog-timer/](https://aariv.xyz/devlog-timer/)
 * **Source Repository:** [https://github.com/draarivpatel-ui/devlog-timer](https://github.com/draarivpatel-ui/devlog-timer)
 
 ## What It Does
